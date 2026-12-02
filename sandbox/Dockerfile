@@ -4,7 +4,7 @@
 # SecurePatch runs it with --network none, memory/CPU/PID limits, a
 # read-only root filesystem and all capabilities dropped, so code from an
 # untrusted repository cannot reach the network or the host.
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
